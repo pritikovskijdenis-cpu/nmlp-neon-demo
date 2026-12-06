@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.neon.casino" version="1.0.0" android-versionCode="10000"
+        xmlns="http://www.w3.org/ns/widgets"
+        xmlns:cdv="http://cordova.apache.org/ns/1.0"
+        xmlns:android="http://schemas.android.com/apk/res/android">
+    <name>Neon</name>
+    <description>Neon</description>
+    <author email="neon@demo.app" href="https://neon.demo">Neon Demo</author>
+    <content src="index.html"/>
+
+    <preference name="android-minSdkVersion" value="21"/>
+    <preference name="android-targetSdkVersion" value="35"/>
+    <preference name="android-compileSdkVersion" value="35"/>
+    <preference name="Fullscreen" value="true"/>
+    <preference name="Orientation" value="portrait"/>
+    <preference name="DisallowOverscroll" value="true"/>
+    <preference name="BackgroundColor" value="0xff0d0d1a"/>
+    <preference name="SplashScreenDelay" value="1500"/>
+    <preference name="AutoHideSplashScreen" value="true"/>
+    <preference name="FadeSplashScreen" value="true"/>
+    <preference name="ShowSplashScreenSpinner" value="false"/>
+    <preference name="AndroidWindowSplashScreenAnimatedIcon" value="resources/icon.png"/>
+    <preference name="AndroidWindowSplashScreenBackground" value="#0a0a18"/>
+
+    <icon src="resources/icon.png"/>
+
+    <platform name="android">
+        <icon src="resources/icon.png"/>
+        <icon density="ldpi" src="resources/icon.png"/>
+        <icon density="mdpi" src="resources/icon.png"/>
+        <icon density="hdpi" src="resources/icon.png"/>
+        <icon density="xhdpi" src="resources/icon.png"/>
+        <icon density="xxhdpi" src="resources/icon.png"/>
+        <icon density="xxxhdpi" src="resources/icon.png"/>
+        <preference name="AndroidWindowSplashScreenAnimatedIcon" value="resources/icon.png"/>
+        <preference name="AndroidWindowSplashScreenBackground" value="#0a0a18"/>
+        <edit-config file="app/src/main/AndroidManifest.xml" mode="merge" target="/manifest/application">
+            <application android:usesCleartextTraffic="true"/>
+        </edit-config>
+    </platform>
+
+    <platform name="ios">
+        <icon src="resources/icon.png"/>
+        <preference name="StatusBarOverlaysWebView" value="false"/>
+    </platform>
+
+    <access origin="*"/>
+    <allow-intent href="http://*/*"/>
+    <allow-intent href="https://*/*"/>
+</widget>
